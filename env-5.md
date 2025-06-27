@@ -8,5 +8,3 @@
 | Env            | Version |
 |----------------|---------|
 | red-1-prod     | 1.2.3   |
-
-<span style="color:blue">some *blue* text</span>.
